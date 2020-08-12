@@ -5,7 +5,7 @@ The `SourceServer` object represents an instance of a source dedicated server, a
 To create a new instance of a server, simply pass a connection string (`ipv4:port`) to the constructor.  
 
 ### Exception Handling
-Any errors that the server anticipates (like a bad response packet, or connection timeout) are raised as a [`SourceError`](#), which closes the connection to the server.  
+Any errors that the server anticipates (like a bad response packet, or connection timeout) are raised as a [`SourceError`](https://github.com/100PXSquared/pythonsourceserver/wiki/Exceptions#sourceerrorserver-sourceserver-message-str), which closes the connection to the server.  
 Note that the actual socket connection to the server is never closed, but the instance is simply marked as closed until a successful retry (see methods table).  
 
 ### The `.info` Property
