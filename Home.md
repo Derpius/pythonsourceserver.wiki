@@ -10,7 +10,7 @@
 [wpSrcSrv]: https://en.wikipedia.org/wiki/Source_(game_engine)#Source_Dedicated_Server "Wikipedia page for Source dedicated servers"
 [wpUDP]: https://en.wikipedia.org/wiki/User_Datagram_Protocol "Wikipedia page for UDP"
 
-# Welcome to the pythonsourceserver wiki
+# Welcome to the Python Source Server Query Library wiki
 
 ### Objects Documentation
 * [SourceServer](#)
