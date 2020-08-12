@@ -12,6 +12,7 @@
 
 # Welcome to the Python Source Server Query Library wiki
 
+## Contents
 ### Objects Documentation
 * [SourceServer](#)
 * [MasterServer](https://github.com/100PXSquared/pythonsourceserver/wiki/MasterServer)
