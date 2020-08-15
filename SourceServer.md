@@ -204,6 +204,6 @@ Each player is a tuple in the form `(index: int, name: str, score: int, duration
 <tr>
 <td> game_id</td>
 <td> int </td>
-<td> The server's 64-bit GameID. If this is present, a more accurate <a href="https://steamdb.info/apps/">AppID</a> is present in the low 24 bits. The earlier <a href="https://steamdb.info/apps/">AppID</a> could have been truncated as it was forced into 16-bit storage.
+<td> The server's 64-bit GameID. If this is present, a more accurate <a href="https://steamdb.info/apps/">AppID</a> is present in the low 24 bits.<br>The earlier <a href="https://steamdb.info/apps/">AppID</a> could have been truncated as it was forced into 16-bit storage.
 </td></tr></tbody></table>
 </td></tr></tbody></table>
