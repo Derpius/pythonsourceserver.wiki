@@ -19,7 +19,7 @@ Any attempts to set this will raise an `AttributeError`.
 | `.retry()`               | Attempts to reconnect to the server                                    |
 | `.ping(places: int = 0)` | Returns the ping to the server rounded to `places` decimal places      |
 | `.getPlayers()`          | Returns a tuple of players. See below for the structure of each player |
-| `.getRules`              | Returns a dictionary of the servers rules                              |
+| `.getRules()`              | Returns a dictionary of the servers rules                              |
 
 Each player is a tuple in the form `(index: int, name: str, score: int, duration: float)`, unless the server is running The Ship, in which case each player tuple is in the form `(index: int, name: str, score: int, duration: float, deaths: int, money: int)`
 
