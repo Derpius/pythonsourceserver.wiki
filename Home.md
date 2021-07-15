@@ -14,10 +14,10 @@
 
 ## Contents
 ### Objects Documentation
-* [SourceServer](https://github.com/100PXSquared/pythonsourceserver/wiki/SourceServer)
-* [MasterServer](https://github.com/100PXSquared/pythonsourceserver/wiki/MasterServer)
+* [SourceServer](https://github.com/Derpius/pythonsourceserver/wiki/SourceServer)
+* [MasterServer](https://github.com/Derpius/pythonsourceserver/wiki/MasterServer)
 
 ## Overview
-The [`SourceServer`](https://github.com/100PXSquared/pythonsourceserver/wiki/SourceServer) object represents an instance of a [source dedicated server](https://en.wikipedia.org/wiki/Source_(game_engine)#Source_Dedicated_Server), and allows you to perform [UDP](https://en.wikipedia.org/wiki/User_Datagram_Protocol) requests without having to manually construct and receive packets.
+The [`SourceServer`](https://github.com/Derpius/pythonsourceserver/wiki/SourceServer) object represents an instance of a [source dedicated server](https://en.wikipedia.org/wiki/Source_(game_engine)#Source_Dedicated_Server), and allows you to perform [UDP](https://en.wikipedia.org/wiki/User_Datagram_Protocol) requests without having to manually construct and receive packets.
 
-The [`MasterServer`](https://github.com/100PXSquared/pythonsourceserver/wiki/MasterServer) object represents a connection to the Steam master servers, which allows you to get a list of connection strings (`ipv4:port`) by sending a query containing a [region code](https://github.com/100PXSquared/pythonsourceserver/wiki/MasterServer#region-codes) and [filters](https://github.com/100PXSquared/pythonsourceserver/wiki/MasterServer#filters).
+The [`MasterServer`](https://github.com/Derpius/pythonsourceserver/wiki/MasterServer) object represents a connection to the Steam master servers, which allows you to get a list of connection strings (`ipv4:port`) by sending a query containing a [region code](https://github.com/Derpius/pythonsourceserver/wiki/MasterServer#region-codes) and [filters](https://github.com/Derpius/pythonsourceserver/wiki/MasterServer#filters).
